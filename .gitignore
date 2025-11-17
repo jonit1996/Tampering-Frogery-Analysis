@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+venv/
+env/
+carDamageEnv/
+
+# Django
+*.sqlite3
+/media/
+staticfiles/
+static/
+
+# VS Code or IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
